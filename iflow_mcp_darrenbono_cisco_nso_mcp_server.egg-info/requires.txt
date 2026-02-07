@@ -1,0 +1,4 @@
+cisco-nso-restconf>=1.0.5
+fastmcp>=2.14.1
+httpx>=0.28.1
+python-dotenv>=1.2.1

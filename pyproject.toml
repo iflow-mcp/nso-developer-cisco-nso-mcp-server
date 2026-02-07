@@ -1,5 +1,5 @@
 [project]
-name = "cisco-nso-mcp-server"
+name = "iflow-mcp_darrenbono-cisco-nso-mcp-server"
 version = "3.1.0"
 license = "MIT"
 description = "Cisco NSO MCP Server"
@@ -7,7 +7,7 @@ readme = "README.md"
 authors = [
     {name = "Darren Bono", email = "dbono215@gmail.com"},
 ]
-requires-python = ">=3.12,<4.0"
+requires-python = ">=3.11,<4.0"
 dependencies = [
     "cisco-nso-restconf>=1.0.5",
     "fastmcp>=2.14.1",
@@ -19,8 +19,12 @@ dependencies = [
 "Homepage" = "https://github.com/dbono711/cisco-nso-mcp-server"
 
 [project.scripts]
-cisco-nso-mcp-server = "cisco_nso_mcp_server.server:main"
+iflow-mcp_darrenbono-cisco-nso-mcp-server = "cisco_nso_mcp_server.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cisco_nso_mcp_server*"]
 
 [build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
